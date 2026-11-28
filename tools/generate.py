@@ -376,7 +376,10 @@ def render_links(data):
     out.append('      </div>')
     out.append('      </div>')
     if data.get("intro"):   # "Broken or missing link?": a footnote, not something to read first
-        out.append(f'      <p class="links-intro links-end">{_esc(data["intro"])}</p>')
+        intro = _esc(data["intro"])
+        for label, url in (data.get("intro_links") or {}).items():   # turn named phrases into links
+            intro = intro.replace(_esc(label), f'<a href="{_esc(url)}" target="_blank" rel="noopener">{_esc(label)}</a>', 1)
+        out.append(f'      <p class="links-intro links-end">{intro}</p>')
     return "\n".join(out)
 
 
@@ -421,7 +424,7 @@ def _platform(url):
 
 def _footer_nav(current):
     items = (("index.html", "Home", "home"), ("courses.html", "Courses", "courses"),
-             ("links.html", "Important links", "links"), ("my-term.html", "My Term", "myterm"),
+             ("links.html", "Important links", "links"), ("my-term.html", "My current courses", "myterm"),
              ("planner.html", "Planner", "planner"),
              ("scam-alert.html", "Scam alert", "scam"),
              ("calculator.html", "Grade calculator", "calculator"), ("nptel.html", "NPTEL", "nptel"),
@@ -973,6 +976,7 @@ def generate_planner():
             "program": data.get("program") or "",
             "q": html_lib.unescape(data.get("prereq") or ""),
             "u": "courses/%s.html" % stem,
+            "k": data.get("kind") or "",
         })
     have = {c["c"] for c in catalog}
     for ex in rules.get("extra_courses") or []:   # degree electives that have no course page yet

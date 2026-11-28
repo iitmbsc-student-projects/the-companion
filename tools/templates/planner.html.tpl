@@ -47,7 +47,7 @@
       </div>
     </div>
     <div class="tb-more">
-      <a class="tb-link" href="my-term.html">My Term</a>
+      <a class="tb-link" href="my-term.html">My current courses</a>
       <a class="tb-link current" href="planner.html">Planner</a>
       <a class="tb-link" href="scam-alert.html">Scam alert</a>
       <a class="tb-link" href="calculator.html">Grade calculator</a>
@@ -66,7 +66,7 @@
 
 <main class="wrap" id="main" tabindex="-1">
   <section class="pl-wrap">
-    <p class="pl-intro">Set a letter grade for each course you have finished. Credits and CGPA update as you go. <span class="signin-hint"><a href="account.html">Sign in</a> to keep them on another device.</span> Rules follow the <a href="{{SOURCE}}" target="_blank" rel="noopener">academics page</a>; check the handbook before an exit.</p>
+    <p class="pl-intro">Add your grades term by term. CGPA and credits update as you go. <span class="signin-hint"><a href="account.html">Sign in</a> to sync across devices.</span> Rules follow the <a href="{{SOURCE}}" target="_blank" rel="noopener">academics page</a> and the <a href="https://docs.google.com/document/u/2/d/e/2PACX-1vRxGnnDCVAO3KX2CGtMIcJQuDrAasVk2JHbDxkjsGrTP5ShhZK8N6ZSPX89lexKx86QPAUswSzGLsOA/pub" target="_blank" rel="noopener">student handbook</a>.</p>
     <div id="pl-root"></div>
   </section>
 </main>

@@ -150,37 +150,54 @@
     getDegreePlan: function () {
       var local = lsGet('companion-degree-plan', null);
       if (!A || !A.client || !A.user) return Promise.resolve(local);
-      return A.client.from('degree_plans').select('track, nptel, apprenticeship, grades').maybeSingle()
+      function shape(row) {
+        return {
+          grades: row.grades || {}, track: row.track || 'ba',
+          nptel: row.nptel || 0, apprenticeship: row.apprenticeship || 0,
+          start: row.start_term || '', terms: row.terms || {}
+        };
+      }
+      function has(plan) {
+        return plan && ((plan.grades && Object.keys(plan.grades).length) || (plan.terms && Object.keys(plan.terms).length));
+      }
+      /* the terms columns come from migration 0006; fall back to the old columns until it is applied */
+      return A.client.from('degree_plans').select('track, nptel, apprenticeship, grades, terms, start_term').maybeSingle()
+        .then(function (q) {
+          if (q.error) return A.client.from('degree_plans').select('track, nptel, apprenticeship, grades').maybeSingle();
+          return q;
+        })
         .then(function (q) {
           var row = q.data;
-          if (row && row.grades && Object.keys(row.grades).length) {
-            var plan = {
-              grades: row.grades, track: row.track || 'ba',
-              nptel: row.nptel || 0, apprenticeship: row.apprenticeship || 0
-            };
+          var plan = row ? shape(row) : null;
+          if (plan && has(plan)) {
+            if (local && local.terms && Object.keys(local.terms).length && !Object.keys(plan.terms).length) {
+              plan.terms = local.terms; plan.start = plan.start || local.start || '';
+            }
             lsSet('companion-degree-plan', plan);
             return plan;
           }
-          if (local && local.grades && Object.keys(local.grades).length) {
+          if (has(local)) {
             return S.setDegreePlan(local).then(function () { return local; });
           }
-          return row ? {
-            grades: row.grades || {}, track: row.track || 'ba',
-            nptel: row.nptel || 0, apprenticeship: row.apprenticeship || 0
-          } : local;
+          return plan || local;
         });
     },
     setDegreePlan: function (plan) {
       lsSet('companion-degree-plan', plan);
       if (!A || !A.client || !A.user) return Promise.resolve();
-      return A.client.from('degree_plans').upsert({
+      var row = {
         user_id: A.user.id,
         track: plan.track === 'dl' ? 'dl' : 'ba',
         nptel: Math.max(0, Math.min(8, plan.nptel || 0)),
         apprenticeship: Math.max(0, Math.min(12, plan.apprenticeship || 0)),
         grades: plan.grades || {},
         updated_at: new Date().toISOString()
-      }, { onConflict: 'user_id' }).catch(function () {});
+      };
+      var full = Object.assign({}, row, { start_term: plan.start || null, terms: plan.terms || {} });
+      return A.client.from('degree_plans').upsert(full, { onConflict: 'user_id' }).then(function (r) {
+        if (r && r.error) return A.client.from('degree_plans').upsert(row, { onConflict: 'user_id' });
+        return r;
+      }).catch(function () {});
     },
 
     setScores: function (term, code, inputs) {

@@ -120,8 +120,27 @@ python generate.py home       # index.html (includes Your term card hooks)
 from all of this — it's still hand-edited directly, once per term, exactly as
 before.
 
+## Checking the site before you commit
+
+```
+python3 tools/check.py             # offline, takes about a second
+python3 tools/check.py --external  # also requests every outside link (needs internet)
+```
+
+It exits 0 on a pass and 1 on a failure. The offline run catches broken local links and
+anchors, missing or orphaned course pages, stale `?v=` cache stamps, invalid JSON, bad
+lecture data and course pages missing the ids their scripts need. `--external` reports
+404 and unreachable links as errors; 401/403/429 and timeouts are warnings because sites
+often block scripts and IITM links need a login, so check those by hand.
+
 ## Where the course-page code lives
 
 `assets/course.js` holds the behaviour for every course page. The template
 (`tools/templates/lecture.html.j2`) only adds each course's own data (`window.COURSE`), so a
 fix to `course.js` reaches all courses without regenerating them.
+
+## Reports
+
+Each run saves its output, overwriting the previous one, in `reports/` (ignored by git):
+`check-latest.txt` and `external-latest.txt`. Each starts with the date and time
+and ends with `PASS` or `FAIL`.

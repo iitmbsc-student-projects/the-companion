@@ -1,5 +1,6 @@
 {
  "intro": "Broken or missing link? Tell us on the Discourse thread or open a GitHub issue.",
+ "intro_links": {"GitHub issue": "https://github.com/iitmbsc-student-projects/the-companion/issues"},
  "groups": [
   {
    "id": "exams",

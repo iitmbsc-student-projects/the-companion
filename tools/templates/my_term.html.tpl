@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>My Term | The Companion</title>
+<title>My current courses | The Companion</title>
 <meta name="description" content="Pick your courses for the term and see your progress, what each exam covers, the lectures left before it, and the end-term marks each grade needs.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Companion">
-<meta property="og:title" content="My Term">
+<meta property="og:title" content="My current courses">
 <meta property="og:description" content="Your term at a glance: progress, exam coverage, pace, and the end-term marks each grade needs.">
 <meta property="og:url" content="https://iitmbsc-student-projects.github.io/the-companion/my-term.html">
 <meta property="og:image" content="https://iitmbsc-student-projects.github.io/the-companion/assets/og.png">
@@ -47,7 +47,7 @@
       </div>
     </div>
     <div class="tb-more">
-      <a class="tb-link current" href="my-term.html">My Term</a>
+      <a class="tb-link current" href="my-term.html">My current courses</a>
       <a class="tb-link" href="planner.html">Planner</a>
       <a class="tb-link" href="scam-alert.html">Scam alert</a>
       <a class="tb-link" href="calculator.html">Grade calculator</a>
@@ -60,7 +60,7 @@
 
 <header class="page-head">
   <div class="wrap">
-    <h1 class="ph-title">My Term</h1>
+    <h1 class="ph-title">My current courses</h1>
   </div>
 </header>
 

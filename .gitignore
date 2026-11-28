@@ -35,3 +35,10 @@ supabase/.temp/
 *.log
 *.tmp
 
+
+# Node (browser tests)
+node_modules/
+package-lock.json
+
+# Check and test reports
+reports/

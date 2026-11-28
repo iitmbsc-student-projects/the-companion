@@ -50,7 +50,6 @@
   .menu .menu-all{font-weight:600;border-bottom:1px solid var(--rule);border-radius:8px 8px 0 0;margin-bottom:4px}
   .menu .menu-all .mi-title{font-family:'Spectral',serif;font-size:15.5px}
 
-
   #menu-nptel{min-width:380px}
   @media(max-width:900px){ .menu,#menu-nptel{min-width:280px} }
   /* phones and narrow windows: two rows. Row 1 = brand + the two menus, row 2 = the other three pages.
@@ -121,7 +120,6 @@
     ol.courses li{grid-template-columns:62px 1fr auto;gap:8px;font-size:14px}
   }
 
-
   #back-to-top{position:fixed;bottom:26px;right:26px;width:46px;height:46px;
     border-radius:50%;background:var(--ink);color:var(--paper);border:none;
     font-family:'IBM Plex Mono',monospace;font-size:19px;line-height:1;cursor:pointer;
@@ -131,7 +129,6 @@
   #back-to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
   #back-to-top:hover{background:var(--accent)}
   @media(max-width:640px){ #back-to-top{bottom:18px;right:18px;width:42px;height:42px} }
-
 
   /* Important links */
   .links-intro{font-family:'Spectral',serif;font-style:italic;color:var(--ink-2);max-width:720px;margin:18px 0 0}
@@ -629,7 +626,6 @@ body[data-page="courses"] .level-head h2{font-size:22px}
 
 /* the top bar holds seven items: give it a little more room than the 920px content column, the same on every page */
 
-
 /* ---- 404 page ---- */
 /* its link cards (the same cards the old front page used) */
   .land-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:clamp(16px,3.5vh,28px);max-width:920px}
@@ -818,7 +814,6 @@ body[data-page="calculator"] .ph-title{font-weight:700}
 
 /* five colour swatches: keep the top bar on one line */
 
-
 /* ---------------------------------------------------------------- accounts */
 .acct-ctl{display:inline-flex;align-items:center;flex:none}
 .sb-bottom .acct-ctl{float:right;margin-top:6px;margin-left:0}
@@ -908,28 +903,14 @@ body[data-page="calculator"] .ph-title{font-weight:700}
 /* ------------------------------------------------------------- planner */
 .pl-wrap{max-width:900px;margin:0 auto}
 .pl-intro{color:var(--ink-2);margin:0 0 12px}
-.pl-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:0 0 10px}
-.pl-stat{display:flex;flex-direction:column;gap:1px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2)}
+
 .pl-stat-k{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
-.pl-stat-v{font-family:'Spectral',serif;font-weight:600;font-size:24px;line-height:1.15}
-.pl-stat-s{font-size:13px;color:var(--ink-2)}
-.pl-miles{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px;padding:0;list-style:none}
-.pl-miles li{padding:3px 8px;border-radius:999px;border:1px solid var(--rule);font-size:12px;color:var(--ink-2)}
-.pl-miles li.is-on{border-color:var(--accent);color:var(--ink);background:var(--paper-2)}
-.pl-next{margin:0 0 12px;padding:0 0 4px}
-.pl-next h2{font-family:'Spectral',serif;font-size:18px;font-weight:600;margin:0 0 4px}
-.pl-stage{margin:0;border-bottom:1px solid var(--rule);background:transparent}
-.pl-stage summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:10px;padding:11px 0}
-.pl-stage summary::-webkit-details-marker{display:none}
-.pl-stage-t{font-family:'Spectral',serif;font-size:18px;font-weight:600}
-.pl-stage .pl-detail{margin:0 0 8px}
-.pl-stage .pl-courses{margin-bottom:8px}
+
 .pl-filter{width:100%;max-width:280px;margin:0 0 8px;padding:7px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);font:500 13.5px 'IBM Plex Sans',sans-serif}
 .pl-tracks,.pl-transfers{margin:0 0 12px;padding:0}
 .pl-track{background:transparent;padding:6px 0;border:0;border-radius:0}
 .pl-detail,.pl-sub{display:block;color:var(--ink-2);font-size:13px}
-.pl-next-list{margin:8px 0 0;padding-left:18px}
-.pl-warn{padding:10px 12px;border:1px solid var(--accent);border-radius:10px;color:var(--accent);font-size:13.5px}
+
 .pl-tracks{display:flex;flex-direction:column;gap:8px}
 .pl-k{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
 .pl-track{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);cursor:pointer}
@@ -945,9 +926,6 @@ body[data-page="calculator"] .ph-title{font-weight:700}
 .pl-c-meta a:hover{color:var(--accent)}
 .pl-code{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--accent)}
 .pl-grade{padding:6px 8px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);font:600 13px 'IBM Plex Mono',monospace}
-.pl-clear{margin:8px 0 24px}
-.pl-clear button{background:none;border:0;padding:0;cursor:pointer;color:var(--ink-2);
-  font:500 13px 'IBM Plex Sans',sans-serif;text-decoration:underline}
 
 /* home: "Your term" card */
 .hm-term{margin:0 0 20px}
@@ -1037,7 +1015,7 @@ html[data-theme="dark"] .tb-logo{background:#f4efe6;border-radius:8px;padding:3p
   font:600 13px 'IBM Plex Sans',sans-serif;cursor:pointer}
 .pl-step:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
 .pl-step:disabled{opacity:.4;cursor:default}
-.pl-next .pl-step{margin:4px 0 2px}
+
 .pl-panel{margin:0 0 14px;padding:2px 2px 0}
 .pl-panel-t{font-family:'Spectral',serif;font-weight:600;font-size:20px;margin:4px 0 2px}
 .pl-prog-t{margin:0 0 6px;font-size:14px;color:var(--ink-2)}
@@ -1047,16 +1025,10 @@ html[data-theme="dark"] .tb-logo{background:#f4efe6;border-radius:8px;padding:3p
 .pl-group > .pl-k{display:block;margin:0 0 4px}
 .pl-panel .pl-courses{border-top:1px solid var(--rule)}
 .pl-panel .pl-filter{margin:10px 0 6px}
-.pl-next{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 4px}
-.pl-next h2{font-size:16px;margin:0}
-.pl-next .pl-step{margin:0;padding:5px 12px;font-size:12.5px}
-.pl-next .pl-next-list{display:flex;flex-wrap:wrap;gap:2px 14px;flex-basis:100%;margin:0;padding:0;list-style:none;font-size:14px}
-.pl-next > p{flex-basis:100%;margin:0}
 
 /* the newer pages (Planner, My Term, Account) sit a little tighter under the nav */
 body[data-page="planner"] .page-head,body[data-page="my-term"] .page-head,body[data-page="account"] .page-head{padding-top:24px}
 body[data-page="planner"] .ph-title,body[data-page="my-term"] .ph-title,body[data-page="account"] .ph-title{font-size:clamp(30px,5vw,38px);margin-bottom:8px}
-.pl-next{margin:0 0 2px}
 
 /* Planner and My Term lists: two columns on wider screens so there is less to scroll */
 .pl-course{font-size:14.5px}
@@ -1077,6 +1049,9 @@ body[data-page="planner"] .ph-title,body[data-page="my-term"] .ph-title,body[dat
 .pl-c-meta > a,.pl-c-meta > span:not(.pl-code):not(.pl-sub){grid-column:2;grid-row:1;font-weight:600;font-size:14.5px;line-height:1.3;color:var(--ink);border:0}
 .pl-c-meta > a:hover{color:var(--accent)}
 .pl-c-meta .pl-sub{grid-column:3;grid-row:1;font-size:12.5px;white-space:nowrap}
+
+.pl-c-meta > span.pl-bestn:not(.pl-code):not(.pl-sub){grid-column:2 / 4;grid-row:auto;font-weight:400;font-size:12.5px;line-height:1.35;color:var(--ink-2)}
+
 .pl-course{padding:6px 0}
 
 /* footer disclaimer on every page */
@@ -1085,12 +1060,44 @@ body[data-page="planner"] .ph-title,body[data-page="my-term"] .ph-title,body[dat
 
 /* Planner: one compact strip for CGPA, credits and the milestones */
 .pl-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin:0 0 8px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2)}
-.pl-top .pl-stat{padding:0;border:0;background:none;flex:0 1 auto;min-width:0}
-.pl-top .pl-stat-v{font-size:22px}
-.pl-top .pl-miles{flex:1 0 100%;margin:2px 0 0}
+
 .pl-intro{font-size:14px;margin:0 0 8px}
 .pl-cgpa-note{margin:0 0 8px}
-@media(min-width:760px){ .pl-top .pl-stat + .pl-stat{padding-left:22px;border-left:1px solid var(--rule)} }
+
+/* Planner: eligibility check */
+.pl-elig{margin:0 0 12px;padding:10px 14px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2)}
+.pl-elig-h{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}
+.pl-elig-h::-webkit-details-marker{display:none}
+.pl-elig-h::after{content:"\25BE";margin-left:auto;color:var(--ink-2);transition:transform .15s}
+.pl-elig:not([open]) .pl-elig-h::after{transform:rotate(-90deg)}
+.pl-elig-t{font-family:'Spectral',serif;font-weight:600;font-size:18px}
+.pl-elig > .pl-detail{margin:2px 0 8px}
+
+.pl-proj{margin:0 0 10px;padding:8px 10px;border-left:3px solid var(--accent-2);background:var(--paper);border-radius:0 8px 8px 0}
+.pl-proj p{margin:0}
+.pl-proj p + p{margin-top:3px}
+.pl-proj-l{font-size:14.5px;font-weight:500}
+.pl-ex-list{display:flex;flex-direction:column;border-top:1px solid var(--rule)}
+.pl-ex{border-bottom:1px solid var(--rule)}
+.pl-ex summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:8px;padding:7px 0;min-height:32px}
+.pl-ex summary::-webkit-details-marker{display:none}
+.pl-ex-mark{flex:none;width:16px;text-align:center;color:var(--ink-2)}
+.pl-ex.is-met .pl-ex-mark,.pl-ex.is-met .pl-ex-st{color:var(--accent)}
+.pl-ex-name{font-weight:500;font-size:14.5px}
+.pl-ex-st{margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--ink-2);white-space:nowrap}
+.pl-ex-l{list-style:none;margin:0 0 8px;padding:0 0 0 24px;display:flex;flex-direction:column;gap:3px}
+.pl-ex-l li{display:flex;gap:8px;font-size:13.5px;line-height:1.4}
+.pl-ex-i{flex:none;width:14px;text-align:center;color:var(--ink-2)}
+.pl-ex-l li.is-ok .pl-ex-i{color:var(--accent)}
+.pl-ex-l li.is-info{color:var(--ink-2)}
+.pl-ex-l li.is-info .pl-ex-i{font-style:italic;font-family:'Spectral',serif}
+
+/* Planner: start-term step and the term-by-term flow */
+
+.pl-bestn{font-size:12.5px;color:var(--ink-2)}
+
+@media(max-width:640px){.pl-course{flex-wrap:wrap}}
+@media(max-width:640px){.pl-elig{padding:9px 11px 11px}}
 
 /* home: cards and "see all" links are plain, with no arrows */
 body.home .quick-card::after,body.home .ht-n::after,body.home .hm-more::after{content:none;display:none}
@@ -1116,7 +1123,6 @@ body.home .qc-title{padding-right:0}
   font:400 13.5px/1.55 'IBM Plex Sans',sans-serif;letter-spacing:0;text-transform:none;color:var(--ink-2)}
 .site-end .se-note .co-i{flex:none;display:grid;place-items:center;width:20px;height:20px;margin-top:1px;border-radius:50%;
   background:var(--tint-2);color:var(--accent);font:italic 700 12px/1 'Spectral',serif}
-
 
 /* ---- Contributors and Updates: tighter ---- */
 ul.people-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
@@ -1150,3 +1156,86 @@ li.pp-card .lk-title{font-size:14px}
   .nav-caret{min-width:34px}
   .acct-btn:not(.is-in){min-height:34px}
 }
+
+.pl-panel{margin:0 0 8px}
+
+.pl-course{padding:4px 0}
+
+.pl-startrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px;padding:6px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2)}
+.pl-startrow .pl-k{margin:0}
+.pl-mini{min-width:0;padding:5px 8px}
+
+.pl-block{margin:0 0 10px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2)}
+.pl-block .pl-top{margin:0;padding:0;border:0;background:none}
+.pl-block .pl-startrow,.pl-block .pl-bar{margin:10px 0 0;padding:10px 0 0;border:0;border-top:1px solid var(--rule);border-radius:0;background:none}
+.pl-sr-g{display:flex;align-items:center;gap:6px}
+.pl-tstep{width:28px;height:30px;padding:0;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+.pl-tstep:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.pl-tstep:disabled{opacity:.4;cursor:default}
+.pl-startrow{gap:8px 18px}
+
+.pl-reset{background:none;border:0;padding:0;cursor:pointer;color:var(--ink-2);font:inherit;font-size:.78rem;text-decoration:underline;margin-left:10px}
+.pl-reset:hover{color:var(--ink)}
+@media(max-width:560px){.pl-sr-g{max-width:100%}.pl-sr-g .pl-mini{flex:1 1 0;min-width:0;max-width:100%;text-overflow:ellipsis}}
+
+.pl-trans{margin:10px 0;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2);padding:8px 14px}
+.pl-trans summary{cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.pl-tr-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:5px 0;border-top:1px solid var(--rule);font-size:.86rem}
+.pl-tr-row:first-of-type{margin-top:8px}
+.pl-tr-t{background:none;border:0;padding:0;cursor:pointer;color:var(--ink);font:inherit;font-weight:600;text-align:left}
+.pl-tr-t:hover{color:var(--accent)}
+.pl-tr-tag{font-family:'IBM Plex Mono',monospace;font-size:.68rem;color:var(--ink-2);border:1px solid var(--rule);border-radius:6px;padding:0 5px}
+.pl-tr-c{color:var(--ink-2);min-width:0;overflow-wrap:anywhere}
+
+.pl-inl{display:inline-block;width:auto;margin:0 3px;vertical-align:baseline}
+
+.pl-termbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:8px 0 10px;padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--paper-2);font-size:.86rem}
+
+.pl-block .pl-top{gap:6px 22px}
+
+.pl-startrow .pl-reset{margin-left:auto}
+.pl-panel-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;margin:4px 0 6px}
+.pl-panel-h .pl-panel-t,.pl-panel-h .pl-prog-t{margin:0}
+.pl-termbar{gap:6px 14px;padding:6px 10px}
+.pl-termbar .pl-sr-g{flex:0 1 auto;min-width:0}
+.pl-termbar .pl-mini{width:auto;flex:0 1 auto;min-width:0;max-width:100%}
+.pl-startrow .pl-lv{flex-direction:row;align-items:center;gap:8px;flex:0 1 auto;min-width:0}
+.pl-startrow .pl-lv .pl-select{width:auto;max-width:100%;min-width:0;padding-top:5px;padding-bottom:5px;font-size:14px}
+.pl-bar-term{align-items:center}
+.pl-bar-term .pl-sr-g{flex:0 1 auto;min-width:0}
+.pl-bar-term .pl-mini{width:auto;min-width:0;max-width:100%}
+.pl-bar-term .pl-steps{margin-left:auto}
+.pl-course .pl-grade{width:78px;flex:0 0 78px}
+
+.pl-block .pl-top{display:block}
+.pl-sum-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px}
+.pl-sum-i{display:flex;align-items:baseline;gap:6px;min-width:0}
+.pl-sum-v{font-family:'Spectral',serif;font-weight:600;font-size:22px;line-height:1.2}
+.pl-sum-s{font-size:13px;color:var(--ink-2)}
+.pl-sum-n{font-size:13px;font-weight:600;color:var(--ink)}
+.pl-mbar{position:relative;height:6px;margin:14px 6px 4px 0;border-radius:3px;background:var(--rule)}
+.pl-mbar-f{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--accent)}
+.pl-mbar-t{position:absolute;top:-3px;width:2px;height:12px;margin-left:-1px;background:var(--ink-2);opacity:.45}
+.pl-mbar-t.is-on{background:var(--accent);opacity:1}
+.pl-mbar-t.is-next{background:var(--ink);opacity:1}
+.pl-mbar-l{position:relative;height:30px;font-size:11px;color:var(--ink-2)}
+.pl-mbar-lb{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;line-height:1.25;white-space:nowrap}
+.pl-mbar-lb.is-end{transform:translateX(-100%);align-items:flex-end}
+.pl-mbar-lb.is-on{color:var(--accent)}
+.pl-mbar-lb.is-next{color:var(--ink);font-weight:600}
+@media(max-width:560px){.pl-mbar-n{display:none}.pl-mbar-l{height:16px}}
+
+.pl-elgs{border-top:1px solid var(--rule)}
+.pl-elg{border-bottom:1px solid var(--rule)}
+.pl-elg > summary{display:flex;align-items:baseline;gap:10px;padding:9px 2px;cursor:pointer;list-style:none}
+.pl-elg > summary::-webkit-details-marker{display:none}
+.pl-elg > summary::before{content:'\25B8';color:var(--ink-2);font-size:12px;transition:transform .15s}
+.pl-elg[open] > summary::before{transform:rotate(90deg)}
+.pl-elg-t{font-weight:600;font-size:14.5px}
+.pl-elg-n{font-size:12.5px;color:var(--ink-2)}
+.pl-panel .pl-elg .pl-courses{border-top:0;padding-bottom:6px}
+.pl-np-old .pl-reset{margin-left:8px}
+
+/* Important links: no arrow on cards or links */
+body[data-page="links"] li.lk-card::after,body[data-page="links"] .lk-more a::after,body[data-page="links"] .lk-foot .lk-alt::after,body[data-page="links"] .quick-card::after{content:none;display:none}
+body[data-page="links"] .group-count{display:none}
