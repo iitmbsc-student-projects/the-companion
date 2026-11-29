@@ -856,5 +856,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2025-26",
+    "text": "Taking the theory and the project together is doable but heavy. There are 7 mandatory graded lab assignments on Flask, Jinja and SQLAlchemy, which prepare you for the project. Learning HTML, CSS and Flask before the term helps. If you do not finish the project in the term, the progress is lost."
+   }
+  ]
+ }
 }

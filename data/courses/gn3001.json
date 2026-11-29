@@ -815,5 +815,18 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2022",
+    "text": "Called a very light course."
+   },
+   {
+    "term": "2025-26",
+    "text": "Content is easy, but weekly assignments and the group project take the time, with subjective questions in quizzes and the end term. Some assignments ask you to record a discussion with other students. Avoid taking it with Software Engineering, since both have group projects."
+   }
+  ]
+ }
 }

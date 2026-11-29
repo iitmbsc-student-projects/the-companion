@@ -649,5 +649,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2024-26",
+    "text": "Students call the theory moderately harder than MAD1 and the project lengthy. Plan the project early and avoid leaving work for the last days. The lectures are praised, and MAD2 plus its project in one term is considered manageable for those comfortable with Flask and Vue."
+   }
+  ]
+ }
 }

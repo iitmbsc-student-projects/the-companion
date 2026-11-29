@@ -542,5 +542,14 @@
    "label": "OPPE",
    "standfirst": "Practice material for the Introduction to Big Data online proctored programming exams. No practice material has been shared for it yet. If you have some, please send it in."
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "May 2023",
+    "text": "Practical and self-exploratory. The assignments take a huge amount of time and there is a four-hour open-internet OPPE."
+   }
+  ]
+ }
 }

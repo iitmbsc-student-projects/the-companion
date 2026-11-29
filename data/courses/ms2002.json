@@ -590,5 +590,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "Apr 2025",
+    "text": "About three assignments, with quizzes a little hard. Previous papers help. Choosing it means taking the business route of the data science diploma, not the deep learning and GenAI route."
+   }
+  ]
+ }
 }

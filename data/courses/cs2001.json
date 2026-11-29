@@ -1411,5 +1411,18 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2021-25",
+    "text": "Content is well liked. Quizzes are easy, the 12-week end term is theory-heavy, and the OPPE is usually easy to score on. Learn SQL early, since several OPPE weeks are SQL-based."
+   },
+   {
+    "term": "Aug 2026",
+    "text": "Many students said the OPPE was much harder than the mock and previous-year questions, with ambiguous wording in the Python and database questions and hidden public test cases."
+   }
+  ]
+ }
 }

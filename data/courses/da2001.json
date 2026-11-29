@@ -917,5 +917,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2026",
+    "text": "The newer data science diploma route. Students describe the theory and project as comparable in difficulty to TDS and advise against taking the theory and its project in the same term. It needs MLT and MLP to be done first."
+   }
+  ]
+ }
 }

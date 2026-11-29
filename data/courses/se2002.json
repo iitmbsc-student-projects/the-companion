@@ -529,5 +529,26 @@
     "url": "https://tds.s-anand.net/"
    }
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2022-23",
+    "text": "A student survey ranked it among the easier diploma courses, and a Sep 2023 student called it easy: no quizzes and straightforward projects."
+   },
+   {
+    "term": "Jan 2025",
+    "text": "Many students struggled. They said no prerequisites were listed, and projects plus the ROE carry 60% of the score. The course team said the grading pattern would not change."
+   },
+   {
+    "term": "May 2025",
+    "text": "Feedback was mixed. Some said it changed how they saw the whole programme, others complained that marks were slow to appear on the portal."
+   },
+   {
+    "term": "2026",
+    "text": "Students describe a steep learning curve, a new tool in almost every lecture and project statements that can be unclear. The course was revamped, with two projects and a ROE that students call hard by design. Projects were rated around 7.5 out of 10 and AI tools are allowed. Taking it in the last diploma term, after System Commands, MAD1 and MLP, is the usual advice."
+   }
+  ]
+ }
 }

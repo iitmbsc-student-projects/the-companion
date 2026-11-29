@@ -545,5 +545,14 @@
    "label": "OPPE",
    "standfirst": "Practice material for the Machine Learning Operations online proctored programming exams. No practice material has been shared for it yet. If you have some, please send it in."
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "Sep 2026",
+    "text": "Very practical, with real-world context each week. It is time-consuming because weekly tasks include recording a video, but not too difficult. The OPPE resembles the graded assignments under time pressure."
+   }
+  ]
+ }
 }

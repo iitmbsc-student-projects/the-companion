@@ -526,5 +526,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2024-26",
+    "text": "Rated excellent in 2024. The first four weeks are tough, then it becomes manageable, with programming assignments. In 2026 it was described as similar to Deep Learning but needing more time on the concepts."
+   }
+  ]
+ }
 }

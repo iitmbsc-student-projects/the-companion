@@ -469,5 +469,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "Sep 2026",
+    "text": "Called scorable, with some terminology to memorise."
+   }
+  ]
+ }
 }

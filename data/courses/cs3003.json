@@ -668,5 +668,26 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2022-23",
+    "text": "Early students called it technically demanding, with no solutions to assignments, while others in 2023 found it one of the easier courses."
+   },
+   {
+    "term": "to 2025",
+    "text": "A course where going through previous papers was enough for an S or A."
+   },
+   {
+    "term": "Sep 2025",
+    "text": "The pattern changed, so previous papers alone no longer worked. Students were split between finding it fun and finding the lectures unclear."
+   },
+   {
+    "term": "May 2026",
+    "text": "Papers were very different from earlier terms and many students struggled to pass. It is now widely rated the hardest core degree course, around 10 out of 10 in difficulty and 9 out of 10 in time. Brush up maths, including trigonometry, and study beyond the lectures."
+   }
+  ]
+ }
 }

@@ -572,5 +572,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2026",
+    "text": "Theory-focused and medium difficulty, around 2.5 out of 5 by one student, slightly harder than Software Engineering. Practice coverage and testing-type questions. In Aug and Sep 2026 a few quiz and end-term questions were corrected after student reports."
+   }
+  ]
+ }
 }

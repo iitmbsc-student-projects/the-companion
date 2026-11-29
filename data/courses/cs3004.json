@@ -865,5 +865,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2023-26",
+    "text": "Excellent lectures. Called the most difficult course by some students in 2023, and about 7 out of 10 in difficulty in 2026. Formulas are provided in exams and questions are mostly conceptual. The diploma-level deep learning course is a useful warm-up."
+   }
+  ]
+ }
 }

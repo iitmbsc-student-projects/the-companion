@@ -200,6 +200,11 @@
     display:flex;align-items:baseline;gap:14px}
   section.chapter h2 .num{font-family:'IBM Plex Mono',monospace;font-size:12px;
     color:var(--accent);letter-spacing:.14em;font-weight:500}
+  .fs-note{font-size:13px;color:var(--ink-2);margin:0 0 6px;line-height:1.5}
+  .fs-list{list-style:none;margin:0;padding:0}
+  .fs-list li{display:grid;grid-template-columns:110px 1fr;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:14.5px;line-height:1.55}
+  .fs-term{font:500 11px/1.6 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  @media (max-width:600px){.fs-list li{grid-template-columns:1fr}}
 
   .tips{border-top:2px solid var(--ink)}
   details.tip{border-bottom:1px solid var(--rule)}
@@ -487,6 +492,7 @@
       <div class="sb-tabs">
         <button type="button" class="nav-item active" id="nav-dashboard" aria-current="page">Dashboard</button>
         <button type="button" class="nav-item" id="nav-syllabus">Syllabus</button>
+        <button type="button" class="nav-item" id="nav-x-reviews" data-extra="reviews">Reviews</button>
       </div>
       <button type="button" class="sb-continue" id="sb-continue" hidden>
         <span class="sc-k" id="sc-k"></span>
@@ -650,6 +656,27 @@
 
     </section>
 
+
+    <section class="panel extra-panel" id="panel-x-reviews">
+
+      <div class="course-head">
+        <div class="kicker">CS4003 · BS elective · 4 credits</div>
+        <h1>Reviews</h1>
+        <p class="standfirst">What students who took this course say about it. Sign in with Google to add yours.</p>
+      </div>
+      <section class="chapter fs-sec">
+        <h2>What students have said in the forum</h2>
+        <p class="fs-note">A short summary of what students wrote about this course in the community forum's feedback and course-selection threads (Nov 2026), oldest first. These are opinions, not official statements, and courses change from term to term.</p>
+        <ul class="fs-list">
+          <li><span class="fs-term">May 2023</span><span class="fs-text">Subjective exams and strong support, including weekly live sessions and timely rubrics. Mostly theoretical, with weekly subjective assignments that take time.</span></li>
+        </ul>
+      </section>
+
+      <section class="chapter">
+        <div id="rv-body">Loading reviews…</div>
+      </section>
+    </section>
+
     <section class="panel" id="panel-lecture">
       <div class="lec-stage">
         <div class="lec-id">
@@ -690,7 +717,8 @@
 <script src="../assets/theme.js?v=a2c00baa"></script>
 <script src="../assets/config.js?v=54927162"></script>
 <script src="../assets/account.js?v=d001c6ca"></script>
-<script src="../assets/stats.js?v=66e1a5bb"></script>
+<script src="../assets/stats.js?v=ceb56d1c"></script>
+<script src="../assets/reviews.js"></script>
 <script src="../assets/sync.js?v=7be9f2a3"></script>
 <script src="../assets/suggest.js?v=da36925c"></script>
 </body>

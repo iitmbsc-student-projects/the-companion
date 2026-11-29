@@ -551,5 +551,14 @@
    "label": "OPPE",
    "standfirst": "Practice material for the Programming in C online proctored programming exams. No practice material has been shared for it yet. If you have some, please send it in."
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2023-26",
+    "text": "Seen as an easy elective for data science students, scorable with practice. Often suggested as a lighter course in a heavy term."
+   }
+  ]
+ }
 }

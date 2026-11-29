@@ -555,5 +555,14 @@
    "a": "10 December for students who did not get a passing grade before. It updates on the portal after 17 November.",
    "t": 219184
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2024-26",
+    "text": "Students call the theory moderately harder than MAD1 and the project lengthy. Plan the project early and avoid leaving work for the last days. The lectures are praised, and MAD2 plus its project in one term is considered manageable for those comfortable with Flask and Vue."
+   }
+  ]
+ }
 }

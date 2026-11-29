@@ -555,5 +555,14 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2023-26",
+    "text": "Feedback on lectures was mixed in 2023. It is occasionally suggested as a lighter elective."
+   }
+  ]
+ }
 }

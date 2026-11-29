@@ -17,7 +17,8 @@
   var css = document.createElement('style');
   css.textContent = [
     '.cs-stats{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:10px}',
-    '.cs-views,.cs-avg{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.03em;color:var(--ink-2,#4a453d)}',
+    '.cs-avg{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.03em;color:var(--ink-2,#4a453d)}',
+    '.cs-revlink{margin-left:14px;padding:0;border:none;background:none;font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.03em;color:var(--accent,#7a1e28);text-decoration:underline;text-underline-offset:3px;cursor:pointer}',
     '.cs-stars{display:inline-flex;gap:1px}',
     '.cs-stars button{width:22px;height:22px;padding:0;border:none;background:transparent;color:var(--rule,#c9c1b0);font:16px/1 "IBM Plex Sans",sans-serif;cursor:pointer}',
     '.cs-stars button.on{color:var(--accent,#7a1e28)}',
@@ -257,7 +258,7 @@
     return num(n) + ' ' + (n === 1 ? one : many);
   }
 
-  var viewsEl, starsEl, avgEl, mine = 0, hover = 0;
+  var starsEl, avgEl, mine = 0, hover = 0;
 
   function paintStars() {
     if (!starsEl) return;
@@ -272,9 +273,6 @@
     if (!head || !COURSE) return;
     var box = document.createElement('div');
     box.className = 'cs-stats';
-    viewsEl = document.createElement('span');
-    viewsEl.className = 'cs-views';
-    viewsEl.textContent = '— views';
     var rate = document.createElement('span');
     rate.className = 'cs-rate';
     starsEl = document.createElement('span');
@@ -297,15 +295,21 @@
     rate.appendChild(starsEl);
     rate.appendChild(document.createTextNode(' '));
     rate.appendChild(avgEl);
-    box.appendChild(viewsEl);
     box.appendChild(rate);
+    var rv = document.createElement('button');
+    rv.type = 'button';
+    rv.className = 'cs-revlink';
+    rv.textContent = 'Reviews';
+    rv.addEventListener('click', function () {
+      var t = document.getElementById('nav-x-reviews');
+      if (t) t.click();
+    });
+    box.appendChild(rv);
     head.appendChild(box);
   }
 
   function paintCourse(data) {
-    if (!viewsEl || !data) return;
-    var views = data.views || 0;
-    viewsEl.textContent = people(views, 'view', 'views');
+    if (!avgEl || !data) return;
     mine = data.my_stars || 0;
     paintStars();
     var signed = window.CompanionAuth && CompanionAuth.user;

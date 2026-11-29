@@ -42,3 +42,6 @@ package-lock.json
 
 # Check and test reports
 reports/
+
+# Local research notes (forum posts etc.), never committed
+local-notes/

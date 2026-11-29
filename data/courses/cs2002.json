@@ -780,5 +780,26 @@
     }
    ]
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2021-24",
+    "text": "Seen as one of the hardest programming courses because it needs a lot of coding practice. In Sep 2024 the OPPE was called straightforward, helped by mock sessions, and it has no minimum passing requirement."
+   },
+   {
+    "term": "Apr 2025",
+    "text": "Students raised discrepancies in a few end-term answer-key questions."
+   },
+   {
+    "term": "Dec 2025",
+    "text": "Students praised the live sessions, tutorial videos, GitHub notes and the live-coding and LeetCode sessions that helped for the OPPE."
+   },
+   {
+    "term": "Sep 2026",
+    "text": "A student said it is close to an easy S if you already practise on LeetCode, with OPPE problems resembling the well-known Blind 75 list."
+   }
+  ]
+ }
 }

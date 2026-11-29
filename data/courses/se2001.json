@@ -581,5 +581,22 @@
    "label": "OPPE",
    "standfirst": "Practice material for the System Commands online proctored programming exam. No practice material has been shared for it yet. If you have some, please send it in."
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "Nov 2023",
+    "text": "After the OPPE, students said most of the batch expected to fail because the questions were much harder than the practice sets."
+   },
+   {
+    "term": "Dec 2025",
+    "text": "Quizzes and the end term are manageable, but the OPPE is the real test. Students asked for a better practice platform. The VM-based procedure was described as clear."
+   },
+   {
+    "term": "Apr 2026",
+    "text": "Students again found the reattempt OPPE too hard compared to practice. Staff answered that the OPPE always feels harder than relaxed practice. The common advice is to code along with every lecture, build debugging skill, and not to pair it with other OPPE courses."
+   }
+  ]
+ }
 }

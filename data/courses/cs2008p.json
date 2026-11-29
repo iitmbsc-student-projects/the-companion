@@ -439,5 +439,22 @@
    "a": "Absence in Batch 1 earns a reattempt. The viva team sends a form to book a new slot.",
    "t": 220404
   }
- ]
+ ],
+ "forum_summary": {
+  "as_of": "Nov 2026",
+  "items": [
+   {
+    "term": "2024",
+    "text": "Practical implementation of the MLT algorithms with scikit-learn. The OPPE rewards typing speed and practice, and the project is quick with good guidance."
+   },
+   {
+    "term": "May 2026",
+    "text": "A difficult term: technical problems in OPPE 1, delays in OPPE 2, Kaggle assignment issues, and debate over missing bonus marks. The morning shift was said to be harder."
+   },
+   {
+    "term": "Sep-Nov 2026",
+    "text": "The end term was called lengthy and partly outside the course content. OPPE 1 was said to be harder than the model papers, with timing pressure and no marks distribution shown beforehand."
+   }
+  ]
+ }
 }
