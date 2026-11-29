@@ -159,7 +159,9 @@ ASSET_STAMP = re.compile(r"assets/[\w.-]+\.(?:css|js)\?v=([0-9a-f]+)")
 
 
 def page_files():
-    return sorted(glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(ROOT, "courses", "*.html")))
+    pages = glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(ROOT, "courses", "*.html"))
+    # Google Search Console verification files (google<id>.html) are plain text, not pages
+    return sorted(p for p in pages if not re.match(r"google[0-9a-f]+\.html$", os.path.basename(p)))
 
 
 def check_pages():
